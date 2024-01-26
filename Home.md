@@ -7,7 +7,7 @@ The scripts are numbered in order to reproduce figures in the paper Amadio et al
 ***
 
 The scripts:
-* [Click here](wiki/0_mapfloats_assimilated::Page)
+* [0_mapfloats_assimilated](wiki/0_mapfloats_assimilated::Page)
 * 1_map_floats_assimilated_MULTI_PSEUDO.py
 
 
